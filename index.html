@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aparna Jewellery - Premium Navigation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo Section -->
+            <div class="logo-section">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="brand-name">Aparna</span>
+                        <span class="brand-subtitle">Jewellery</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Navigation Menu -->
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-home"></i></span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-info-circle"></i></span>
+                            <span class="nav-text">About</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#collections" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-gem"></i></span>
+                            <span class="nav-text">Collections</span>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#products" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-ring"></i></span>
+                            <span class="nav-text">Products</span>
+                            <span class="dropdown-arrow"><i class="fas fa-chevron-down"></i></span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <div class="dropdown-content">
+                                <div class="dropdown-section">
+                                    <h3>Jewelry Types</h3>
+                                    <a href="#products" class="dropdown-link" data-filter="rings">
+                                        <i class="fas fa-ring"></i>
+                                        <span>Rings</span>
+                                    </a>
+                                    <a href="#products" class="dropdown-link" data-filter="necklaces">
+                                        <i class="fas fa-necklace"></i>
+                                        <span>Necklaces</span>
+                                    </a>
+                                    <a href="#products" class="dropdown-link" data-filter="earrings">
+                                        <i class="fas fa-earrings"></i>
+                                        <span>Earrings</span>
+                                    </a>
+                                    <a href="#products" class="dropdown-link" data-filter="bracelets">
+                                        <i class="fas fa-bracelet"></i>
+                                        <span>Bracelets</span>
+                                    </a>
+                                </div>
+                                <div class="dropdown-section">
+                                    <h3>Categories</h3>
+                                    <a href="#products" class="dropdown-link" data-filter="wedding">
+                                        <i class="fas fa-heart"></i>
+                                        <span>Wedding</span>
+                                    </a>
+                                    <a href="#products" class="dropdown-link" data-filter="casual">
+                                        <i class="fas fa-star"></i>
+                                        <span>Casual</span>
+                                    </a>
+                                    <a href="#products" class="dropdown-link" data-filter="luxury">
+                                        <i class="fas fa-crown"></i>
+                                        <span>Luxury</span>
+                                    </a>
+                                    <a href="#products" class="dropdown-link" data-filter="vintage">
+                                        <i class="fas fa-clock"></i>
+                                        <span>Vintage</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-images"></i></span>
+                            <span class="nav-text">Gallery</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-envelope"></i></span>
+                            <span class="nav-text">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right Side Actions -->
+            <div class="nav-actions">
+                <div class="action-item search-container">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div class="search-box" id="searchBox">
+                        <input type="text" placeholder="Search jewelry..." class="search-input">
+                        <button class="search-submit">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="action-item">
+                    <button class="wishlist-btn">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                </div>
+                
+                <div class="action-item">
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                    </button>
+                </div>
+                
+                <div class="action-item">
+                    <button class="user-btn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-toggle" id="mobileToggle">
+                <div class="hamburger">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+            <div class="mobile-menu">
+                <div class="mobile-menu-header">
+                    <div class="mobile-logo">
+                        <i class="fas fa-gem"></i>
+                        <span>Aparna Jewellery</span>
+                    </div>
+                    <button class="mobile-close" id="mobileClose">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="mobile-menu-content">
+                    <ul class="mobile-nav-list">
+                        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+                        <li><a href="#about" class="mobile-nav-link">About</a></li>
+                        <li><a href="#collections" class="mobile-nav-link">Collections</a></li>
+                        <li class="mobile-dropdown">
+                            <button class="mobile-dropdown-toggle">
+                                <span>Products</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="mobile-dropdown-content">
+                                <a href="#rings" class="mobile-dropdown-link">Rings</a>
+                                <a href="#necklaces" class="mobile-dropdown-link">Necklaces</a>
+                                <a href="#earrings" class="mobile-dropdown-link">Earrings</a>
+                                <a href="#bracelets" class="mobile-dropdown-link">Bracelets</a>
+                            </div>
+                        </li>
+                        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Homepage Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-carousel">
+                <div class="hero-slide active" data-bg="Assets/images/Gallery/Rings image/1.png">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-content">
+                        <h1>Exquisite Rings Collection</h1>
+                        <p>From engagement rings to fashion statements, discover our stunning collection of handcrafted rings</p>
+                    </div>
+                </div>
+                <div class="hero-slide" data-bg="Assets/images/Gallery/Necklace images/1.png">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-content">
+                        <h1>Elegant Necklaces</h1>
+                        <p>Adorn yourself with our beautiful collection of necklaces, from delicate chains to statement pieces</p>
+                    </div>
+                </div>
+                <div class="hero-slide" data-bg="Assets/images/Gallery/Earrings image/1.png">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-content">
+                        <h1>Stunning Earrings</h1>
+                        <p>Complete your look with our dazzling earrings, from classic studs to dramatic chandelier designs</p>
+                    </div>
+                </div>
+                <div class="hero-slide" data-bg="Assets/images/Gallery/Bracelets and Chains image/1.png">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-content">
+                        <h1>Charming Bracelets</h1>
+                        <p>Wrap your wrist in elegance with our collection of bracelets and chains, crafted with precision</p>
+                    </div>
+                </div>
+                <div class="hero-slide" data-bg="Assets/images/Gallery/Bangels image/1.png">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-content">
+                        <h1>Traditional Bangles</h1>
+                        <p>Embrace tradition with our beautiful bangles, perfect for weddings and special celebrations</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Carousel Navigation Dots -->
+        </section>
+
+        <!-- Daily Pricing Section -->
+        <section id="pricing" class="pricing-section">
+            <div class="pricing-container">
+                <h2>Today's Metal Rates</h2>
+                <p class="pricing-subtitle">Live market prices updated daily</p>
+                <div class="pricing-grid">
+                    <div class="price-card gold">
+                        <div class="price-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <div class="price-info">
+                            <h3>Gold (24K)</h3>
+                            <div class="price-value">
+                                <span class="currency">₹</span>
+                                <span class="amount" id="gold-24k-price">62,500</span>
+                                <span class="unit">/10g</span>
+                            </div>
+                            <div class="price-change">
+                                <span class="change" id="gold-24k-change">+125</span>
+                                <span class="change-percent" id="gold-24k-percent">+2.04%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="price-card gold-22k">
+                        <div class="price-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="price-info">
+                            <h3>Gold (22K)</h3>
+                            <div class="price-value">
+                                <span class="currency">₹</span>
+                                <span class="amount" id="gold-22k-price">57,500</span>
+                                <span class="unit">/10g</span>
+                            </div>
+                            <div class="price-change">
+                                <span class="change" id="gold-22k-change">+115</span>
+                                <span class="change-percent" id="gold-22k-percent">+2.04%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="price-card silver">
+                        <div class="price-icon">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                        <div class="price-info">
+                            <h3>Silver (999)</h3>
+                            <div class="price-value">
+                                <span class="currency">₹</span>
+                                <span class="amount" id="silver-price">85,000</span>
+                                <span class="unit">/kg</span>
+                            </div>
+                            <div class="price-change">
+                                <span class="change" id="silver-change">+2.5</span>
+                                <span class="change-percent" id="silver-percent">+3.03%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="price-card diamond">
+                        <div class="price-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <div class="price-info">
+                            <h3>Diamond (1 Carat)</h3>
+                            <div class="price-value">
+                                <span class="currency">₹</span>
+                                <span class="amount" id="diamond-price">1,85,000</span>
+                                <span class="unit">/carat</span>
+                            </div>
+                            <div class="price-change">
+                                <span class="change" id="diamond-change">-2,500</span>
+                                <span class="change-percent" id="diamond-percent">-1.33%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pricing-footer">
+                    <div class="pricing-info">
+                        <p class="last-updated">Last updated: <span id="last-updated">Today at 9:30 AM</span></p>
+                        <p class="data-source">Data source: <a href="https://www.rbgoldspot.com/" target="_blank" rel="noopener">RB Gold Spot</a></p>
+                    </div>
+                    <button class="refresh-prices" onclick="refreshPrices()">
+                        <i class="fas fa-sync-alt"></i>
+                        Refresh Prices
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About Aparna Jewellery</h2>
+                        <p class="about-description">
+                            Since our establishment in 2002, Aparna Jewellery has been crafting exquisite pieces that celebrate life's most precious moments. Our passion for traditional craftsmanship combined with contemporary design has made us a trusted name in fine jewelry.
+                        </p>
+                        
+                        <div class="company-story">
+                            <h3>Our Story</h3>
+                            <p>Founded in 2002, Aparna Jewellery began as a small family business with a vision to create beautiful, high-quality jewelry that would be cherished for generations. Over the years, we have grown into a trusted name in the jewelry industry, combining traditional craftsmanship with contemporary designs.</p>
+                        </div>
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-gem"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3>Premium Quality</h3>
+                                    <p>We use only the finest materials and precious stones to create jewelry that lasts a lifetime.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-hands"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3>Handcrafted Excellence</h3>
+                                    <p>Each piece is meticulously crafted by our skilled artisans using time-honored techniques.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3>Timeless Design</h3>
+                                    <p>Our designs blend classic elegance with modern sophistication for every occasion.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="owner-section">
+                            <div class="owner-image">
+                                <img src="Assets/images/about section/1234.png" alt="M Vera Venkat Satya Sai - Founder of Aparna Jewellery" />
+                            </div>
+                            <div class="owner-info">
+                                <h3>Meet Our Founder</h3>
+                                <p class="owner-name">M Vera Venkat Satya Sai</p>
+                                <p class="owner-description">With a vision to bring exceptional jewelry craftsmanship to our customers, M Vera Venkat Satya Sai established Aparna Jewellery in 2002. His passion for quality and attention to detail continues to drive our commitment to excellence in every piece we create.</p>
+                                <div class="company-stats">
+                                    <div class="stat-item">
+                                        <span class="stat-number">22+</span>
+                                        <span class="stat-label">Years of Excellence</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-number">1000+</span>
+                                        <span class="stat-label">Happy Customers</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections Section -->
+        <section id="collections" class="collections-section">
+            <div class="collections-container">
+                <h2>Our Collections</h2>
+                <p class="section-subtitle">Discover our curated jewelry collections crafted with passion and precision</p>
+                <div class="collections-grid">
+                    <div class="collection-card">
+                        <div class="collection-image">
+                            <img src="Assets/images/Gallery/Rings image/1.png" alt="Wedding Collection" />
+                        </div>
+                        <div class="collection-content">
+                            <h3>Wedding Collection</h3>
+                            <p>Symbols of eternal love and commitment</p>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-image">
+                            <img src="Assets/images/Gallery/Necklace images/1.png" alt="Luxury Collection" />
+                        </div>
+                        <div class="collection-content">
+                            <h3>Luxury Collection</h3>
+                            <p>Exquisite pieces for special occasions</p>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-image">
+                            <img src="Assets/images/Gallery/Earrings image/1.png" alt="Casual Collection" />
+                        </div>
+                        <div class="collection-content">
+                            <h3>Casual Collection</h3>
+                            <p>Everyday elegance and comfort</p>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-image">
+                            <img src="Assets/images/Gallery/Bracelets and Chains image/1.png" alt="Vintage Collection" />
+                        </div>
+                        <div class="collection-content">
+                            <h3>Vintage Collection</h3>
+                            <p>Timeless designs with modern appeal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="products-section">
+            <div class="products-container">
+                <h2>Our Products</h2>
+                <p class="section-subtitle">Explore our wide range of jewelry pieces, each crafted with attention to detail</p>
+                <div class="products-grid">
+                    <div class="product-category">
+                        <div class="product-image">
+                            <img src="Assets/images/Gallery/Rings image/2.png" alt="Rings Collection" />
+                        </div>
+                        <div class="product-content">
+                            <h3>Rings</h3>
+                            <p>From engagement rings to fashion statements</p>
+                            <ul class="product-list">
+                                <li>Engagement Rings</li>
+                                <li>Wedding Bands</li>
+                                <li>Fashion Rings</li>
+                                <li>Cocktail Rings</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <div class="product-image">
+                            <img src="Assets/images/Gallery/Necklace images/2.png" alt="Necklaces Collection" />
+                        </div>
+                        <div class="product-content">
+                            <h3>Necklaces</h3>
+                            <p>Elegant neckpieces for every style</p>
+                            <ul class="product-list">
+                                <li>Pendant Necklaces</li>
+                                <li>Chain Necklaces</li>
+                                <li>Choker Necklaces</li>
+                                <li>Statement Necklaces</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <div class="product-image">
+                            <img src="Assets/images/Gallery/Earrings image/2.png" alt="Earrings Collection" />
+                        </div>
+                        <div class="product-content">
+                            <h3>Earrings</h3>
+                            <p>From subtle studs to dramatic drops</p>
+                            <ul class="product-list">
+                                <li>Stud Earrings</li>
+                                <li>Hoop Earrings</li>
+                                <li>Drop Earrings</li>
+                                <li>Chandelier Earrings</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <div class="product-image">
+                            <img src="Assets/images/Gallery/Bracelets and Chains image/2.png" alt="Bracelets Collection" />
+                        </div>
+                        <div class="product-content">
+                            <h3>Bracelets & Bangles</h3>
+                            <p>Wrist adornments for every occasion</p>
+                            <ul class="product-list">
+                                <li>Chain Bracelets</li>
+                                <li>Bangle Bracelets</li>
+                                <li>Cuff Bracelets</li>
+                                <li>Charm Bracelets</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <h2>Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Visit Our Store</h3>
+                                <p>123 Jewelry Street, Diamond District<br>New York, NY 10001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Call Us</h3>
+                                <p>+91 6301160971<br>+91 9492468099</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h3>WhatsApp Us</h3>
+                                <p>
+                                    <a href="https://wa.me/916301160971" target="_blank" class="whatsapp-link">+91 6301160971</a><br>
+                                    <a href="https://wa.me/919492468099" target="_blank" class="whatsapp-link">+91 9492468099</a>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email Us</h3>
+                                <p>info@aparnajewellery.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-section">
+                        <h3>Find Us</h3>
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878459418!3d40.74844097932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" 
+                                width="100%" 
+                                height="300" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ordering-section">
+                    <h3>How to Order</h3>
+                    <div class="ordering-options">
+                        <div class="order-method">
+                            <i class="fas fa-store"></i>
+                            <h4>Visit Our Store</h4>
+                            <p>Browse our complete collection in person and get personalized assistance</p>
+                        </div>
+                        <div class="order-method">
+                            <i class="fas fa-phone"></i>
+                            <h4>Call to Order</h4>
+                            <p>Call us at +91 6301160971 or +91 9492468099 to place an order or get information about our products</p>
+                        </div>
+                        <div class="order-method">
+                            <i class="fab fa-whatsapp"></i>
+                            <h4>WhatsApp Order</h4>
+                            <p>
+                                <a href="https://wa.me/916301160971" target="_blank" class="whatsapp-link">+91 6301160971</a> or 
+                                <a href="https://wa.me/919492468099" target="_blank" class="whatsapp-link">+91 9492468099</a>
+                            </p>
+                        </div>
+                        <div class="order-method">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email Inquiry</h4>
+                            <p>Send us detailed specifications via email</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aparna Jewellery</h3>
+                    <p>Since 2002, we've been crafting exquisite jewelry that celebrates life's most precious moments.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/aparnajewellery" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://facebook.com/aparnajewellery" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://youtube.com/@aparnajewellery" target="_blank" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#products">Custom Jewelry</a></li>
+                        <li><a href="#products">Jewelry Repair</a></li>
+                        <li><a href="#products">Appraisal</a></li>
+                        <li><a href="#contact">Consultation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Jewelry Street, Diamond District, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> +91 6301160971, +91 9492468099</p>
+                        <p><i class="fab fa-whatsapp"></i> 
+                            <a href="https://wa.me/916301160971" target="_blank" class="whatsapp-link">+91 6301160971</a>, 
+                            <a href="https://wa.me/919492468099" target="_blank" class="whatsapp-link">+91 9492468099</a>
+                        </p>
+                        <p><i class="fas fa-envelope"></i> info@aparnajewellery.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Aparna Jewellery. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="terms-conditions.html">Terms & Conditions</a>
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                        <a href="return-policy.html">Return Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/916301160971" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-tooltip">Chat with us on WhatsApp: +91 6301160971</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Aparna Jewellery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <span class="logo-text">Aparna Jewellery</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="nav-icon fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">
+                        <i class="nav-icon fas fa-info-circle"></i>
+                        <span>About</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#collections" class="nav-link">
+                        <i class="nav-icon fas fa-layer-group"></i>
+                        <span>Collections</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#products" class="nav-link">
+                        <i class="nav-icon fas fa-gem"></i>
+                        <span>Products</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link active">
+                        <i class="nav-icon fas fa-images"></i>
+                        <span>Gallery</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">
+                        <i class="nav-icon fas fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="search-btn" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="user-btn" aria-label="Account">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="cart-btn" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+            
+            <button class="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Gallery Hero Section -->
+        <section class="gallery-hero">
+            <div class="gallery-hero-content">
+                <h1>Our Jewelry Gallery</h1>
+                <p>Explore our stunning collection of handcrafted jewelry pieces</p>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section">
+            <div class="gallery-container">
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="rings">Rings</button>
+                    <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+                    <button class="filter-btn" data-filter="earrings">Earrings</button>
+                    <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+                    <button class="filter-btn" data-filter="bangles">Bangles</button>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Rings Gallery -->
+                    <div class="gallery-item" data-category="rings">
+                        <img src="Assets/images/Gallery/Rings image/1.png" alt="Luxury Ring 1" />
+                        <div class="gallery-overlay">
+                            <h3>Diamond Ring</h3>
+                            <p>Exquisite diamond ring with intricate details</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="rings">
+                        <img src="Assets/images/Gallery/Rings image/2.png" alt="Luxury Ring 2" />
+                        <div class="gallery-overlay">
+                            <h3>Gold Ring</h3>
+                            <p>Beautiful gold ring with traditional design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="rings">
+                        <img src="Assets/images/Gallery/Rings image/3.png" alt="Luxury Ring 3" />
+                        <div class="gallery-overlay">
+                            <h3>Wedding Ring</h3>
+                            <p>Elegant wedding ring for special occasions</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Necklaces Gallery -->
+                    <div class="gallery-item" data-category="necklaces">
+                        <img src="Assets/images/Gallery/Necklace images/1.png" alt="Luxury Necklace 1" />
+                        <div class="gallery-overlay">
+                            <h3>Pearl Necklace</h3>
+                            <p>Classic pearl necklace with gold chain</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="necklaces">
+                        <img src="Assets/images/Gallery/Necklace images/2.png" alt="Luxury Necklace 2" />
+                        <div class="gallery-overlay">
+                            <h3>Diamond Necklace</h3>
+                            <p>Stunning diamond necklace with intricate design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="necklaces">
+                        <img src="Assets/images/Gallery/Necklace images/3.png" alt="Luxury Necklace 3" />
+                        <div class="gallery-overlay">
+                            <h3>Gold Necklace</h3>
+                            <p>Traditional gold necklace with modern touch</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Earrings Gallery -->
+                    <div class="gallery-item" data-category="earrings">
+                        <img src="Assets/images/Gallery/Earrings image/1.png" alt="Luxury Earrings 1" />
+                        <div class="gallery-overlay">
+                            <h3>Diamond Earrings</h3>
+                            <p>Elegant diamond earrings for special events</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="earrings">
+                        <img src="Assets/images/Gallery/Earrings image/2.png" alt="Luxury Earrings 2" />
+                        <div class="gallery-overlay">
+                            <h3>Gold Earrings</h3>
+                            <p>Beautiful gold earrings with traditional motifs</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="earrings">
+                        <img src="Assets/images/Gallery/Earrings image/3.png" alt="Luxury Earrings 3" />
+                        <div class="gallery-overlay">
+                            <h3>Pearl Earrings</h3>
+                            <p>Classic pearl earrings with gold setting</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Bracelets Gallery -->
+                    <div class="gallery-item" data-category="bracelets">
+                        <img src="Assets/images/Gallery/Bracelets and Chains image/1.png" alt="Luxury Bracelet 1" />
+                        <div class="gallery-overlay">
+                            <h3>Diamond Bracelet</h3>
+                            <p>Exquisite diamond bracelet with intricate chain</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="bracelets">
+                        <img src="Assets/images/Gallery/Bracelets and Chains image/2.png" alt="Luxury Bracelet 2" />
+                        <div class="gallery-overlay">
+                            <h3>Gold Bracelet</h3>
+                            <p>Beautiful gold bracelet with traditional design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="bracelets">
+                        <img src="Assets/images/Gallery/Bracelets and Chains image/3.png" alt="Luxury Bracelet 3" />
+                        <div class="gallery-overlay">
+                            <h3>Chain Bracelet</h3>
+                            <p>Elegant chain bracelet for everyday wear</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Bangles Gallery -->
+                    <div class="gallery-item" data-category="bangles">
+                        <img src="Assets/images/Gallery/Bangels image/1.png" alt="Luxury Bangles 1" />
+                        <div class="gallery-overlay">
+                            <h3>Traditional Bangles</h3>
+                            <p>Classic traditional bangles with gold finish</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="bangles">
+                        <img src="Assets/images/Gallery/Bangels image/2.png" alt="Luxury Bangles 2" />
+                        <div class="gallery-overlay">
+                            <h3>Designer Bangles</h3>
+                            <p>Modern designer bangles with unique patterns</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="bangles">
+                        <img src="Assets/images/Gallery/Bangels image/3.png" alt="Luxury Bangles 3" />
+                        <div class="gallery-overlay">
+                            <h3>Wedding Bangles</h3>
+                            <p>Special wedding bangles with intricate details</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aparna Jewellery</h3>
+                    <p>Since 2002, we've been crafting exquisite jewelry that celebrates life's most precious moments.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/aparnajewellery" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://facebook.com/aparnajewellery" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://youtube.com/@aparnajewellery" target="_blank" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+                        <a href="https://wa.me/15551234567" target="_blank" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#collections">Collections</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="index.html#products">Custom Jewelry</a></li>
+                        <li><a href="index.html#products">Jewelry Repair</a></li>
+                        <li><a href="index.html#products">Appraisal</a></li>
+                        <li><a href="index.html#contact">Consultation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Jewelry Street, Diamond District, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@aparnajewellery.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Aparna Jewellery. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="terms-conditions.html">Terms & Conditions</a>
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                        <a href="return-policy.html">Return Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/15551234567" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Gallery filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+                    
+                    const filter = btn.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                            item.style.opacity = '1';
+                        } else {
+                            item.style.display = 'none';
+                            item.style.opacity = '0';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/15551234567" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+        </a>
+    </div>
+</body>
+</html>
